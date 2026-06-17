@@ -1,1 +1,1 @@
-# Linux-automation
+# Shell Scripting Journey
